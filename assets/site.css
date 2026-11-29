@@ -454,7 +454,7 @@ body.theme-blue .hl-on-dark{color:#93b7ff!important}
 .mk-count{font-size:14px;color:var(--ink-3);margin:18px 2px 14px}
 .mk-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
 .mk-card{background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r-card);overflow:hidden;display:flex;flex-direction:column}
-.mk-img{aspect-ratio:4/3;background:var(--tint-1)}
+.mk-img{aspect-ratio:16/9;background:var(--tint-1)}
 .mk-img img{width:100%;height:100%;object-fit:cover}
 .mk-ph{display:block;width:100%;height:100%}
 .mk-body{padding:18px;display:flex;flex-direction:column;gap:6px;flex:1}

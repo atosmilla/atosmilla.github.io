@@ -11,5 +11,15 @@
 //   imagem: "assets/produtos/notas.jpg", // opcional
 //   mensagem: "Oi Atos! Quero o Programa de notas."
 // },
+// link: opcional. Se tiver, o botão "Conhecer" abre o site do produto em vez do WhatsApp.
 window.PRODUTOS = [
+  {
+    nome: "Mesa Pronta",
+    categoria: "Programas",
+    descricao: "Cardápio digital com QR Code na mesa. O cliente pede pelo celular, sem aplicativo, e o pedido chega na central do restaurante.",
+    preco: "A partir de R$ 72,50/mês",
+    imagem: "assets/produtos/mesa-pronta.jpg",
+    link: "https://mesapronta-delta.vercel.app/",
+    mensagem: "Oi Atos! Quero saber mais sobre o Mesa Pronta."
+  }
 ];
